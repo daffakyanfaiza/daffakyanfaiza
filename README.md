@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Daffa Kyanfaiza 👋
 
-<!--
-**daffakyanfaiza/daffakyanfaiza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **Statistics & Data Science** student at IPB University. I build LLM applications and data products that turn messy survey data into something people can act on.
 
-Here are some ideas to get you started:
+## What I can help with
+- Interactive dashboards (Streamlit, Plotly)
+- LLM features: assistants that answer from your own data
+- Survey data cleaning, harmonization and analysis
+- Machine learning prototypes
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+| Project | What it does | Links |
+|---|---|---|
+| **Survey Data Integration** | Matches columns across surveys with different codes and wording, with human review, and groups open-ended answers | [Demo](https://integrasi-data-survei-pehkkmi4xrfmqbrwlfpw2y.streamlit.app/) · [Code](https://github.com/daffakyanfaiza/integrasi-data-survei) |
+| **Bank XYZ CX Dashboard** | NPS, importance-performance analysis, clustering and an AI assistant on anonymized survey data. English / Indonesian | [Demo](https://dashboard-baru-qxpwdrgculfpb2wpezkz7t.streamlit.app/) |
+| **Vector-Borne Disease Decision Support** | Research prototype with explainable predictions. Top 11, FIT International Data Science Competition 2026 (team of 2) | [Code](https://github.com/daffakyanfaiza/Prototype) |
+| **NGARTOS** | Bookkeeping web app for small businesses (Indonesian) | [Demo](https://buku-kas-app-seven.vercel.app) · [Code](https://github.com/daffakyanfaiza/buku-kas-app) |
+
+**Portfolio:** https://portofolio-daffa15.vercel.app
+
+---
+
+## Bahasa Indonesia
+
+Mahasiswa tingkat akhir **Statistika dan Sains Data** di IPB. Saya membuat aplikasi LLM dan produk data: *dashboard* interaktif, asisten AI berbasis data sendiri, pengolahan data survei, dan prototipe *machine learning*.
