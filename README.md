@@ -11,9 +11,10 @@ Final-year **Statistics & Data Science** student at IPB University. I build LLM 
 ## Selected projects
 | Project | What it does | Links |
 |---|---|---|
+| **Waste Management Monitoring** | Web app for Sumedang Regency's environmental agency: monthly waste input, dashboard and evaluation scoring. Google Apps Script, Indonesian interface | [Demo](https://script.google.com/macros/s/AKfycbyBc9GuWEJNXQVMlQm-YJB78EePxaM63JKKaDauqerLH5z5T1UMdvmv-8yRMXztdGfaMA/exec?dashboard=1) (random data) · Private client code |
 | **Survey Data Integration** | Matches columns across surveys with different codes and wording, with human review, and groups open-ended answers | [Demo](https://integrasi-data-survei-pehkkmi4xrfmqbrwlfpw2y.streamlit.app/) · [Code](https://github.com/daffakyanfaiza/integrasi-data-survei) |
 | **Bank XYZ CX Dashboard** | NPS, importance-performance analysis, clustering and an AI assistant on anonymized survey data. English / Indonesian | [Demo](https://dashboard-baru-qxpwdrgculfpb2wpezkz7t.streamlit.app/) |
-| **Vector-Borne Disease Decision Support** | Research prototype with explainable predictions. Top 11, FIT International Data Science Competition 2026 (team of 2) | [Code](https://github.com/daffakyanfaiza/Prototype) |
+| **Vector-Borne Disease Decision Support** | Research prototype with explainable predictions. Top 11, FIT International Data Science Competition 2026 (team of 2) | [Demo](https://vector-borne-disease-dss-bfovmkukvbhhjcey2wzcsk.streamlit.app/) · [Code](https://github.com/daffakyanfaiza/vector-borne-disease-dss) |
 | **NGARTOS** | Bookkeeping web app for small businesses (Indonesian) | [Demo](https://buku-kas-app-seven.vercel.app) · [Code](https://github.com/daffakyanfaiza/buku-kas-app) |
 
 **Portfolio:** https://portofolio-daffa15.vercel.app
