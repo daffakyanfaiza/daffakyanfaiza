@@ -15,9 +15,10 @@ Final-year **Statistics & Data Science** student at IPB University. I build LLM 
 | **Survey Data Integration** | Matches columns across surveys with different codes and wording, with human review, and groups open-ended answers | [Demo](https://integrasi-data-survei-pehkkmi4xrfmqbrwlfpw2y.streamlit.app/) · [Code](https://github.com/daffakyanfaiza/integrasi-data-survei) |
 | **Bank XYZ CX Dashboard** | NPS, importance-performance analysis, clustering and an AI assistant on anonymized survey data. English / Indonesian | [Demo](https://dashboard-baru-qxpwdrgculfpb2wpezkz7t.streamlit.app/) |
 | **Vector-Borne Disease Decision Support** | Research prototype with explainable predictions. Top 11, FIT International Data Science Competition 2026 (team of 2) | [Demo](https://vector-borne-disease-dss-bfovmkukvbhhjcey2wzcsk.streamlit.app/) · [Code](https://github.com/daffakyanfaiza/vector-borne-disease-dss) |
+| **Generative Image Studio** | Text-to-image, object replacement and outpainting with Stable Diffusion 1.5 (Dicoding course project) | [Demo video](https://drive.google.com/drive/folders/1zNsqGGfDb-GX6vZ1Cr-3ClQ8WWrKTAgD?usp=sharing) · [Code](https://github.com/daffakyanfaiza/generative-image-studio) |
 | **NGARTOS** | Bookkeeping web app for small businesses (Indonesian) | [Demo](https://buku-kas-app-seven.vercel.app) · [Code](https://github.com/daffakyanfaiza/buku-kas-app) |
 
-**Portfolio:** https://portofolio-daffa15.vercel.app
+**Portfolio:** https://portofolio-seven-alpha-16.vercel.app
 
 ---
 
